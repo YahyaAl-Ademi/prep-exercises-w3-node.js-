@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+# Config file
+server/config.js
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+
+# Database
+*.db
